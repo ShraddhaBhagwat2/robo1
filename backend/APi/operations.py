@@ -138,6 +138,7 @@ def run_test_consumption(sample_id: str, db: Session = Depends(get_db)):
         "message": f"Test run for {sample_id}. Consumption logged."
     }
 
+
 @router.get("/current-stock")
 def get_current_stock(db: Session = Depends(get_db)):
     """
